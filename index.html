@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Check Reposição – Supermercado do Bairro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Logo do Mercado" class="logo" />
+    <h1>Check Reposição – Supermercado do Bairro</h1>
+  </header>
+
+  <main id="app">
+    <section class="menu">
+      <button onclick="navegar('checklist')">Iniciar Checklist</button>
+      <button onclick="navegar('layouts')">Visualizar Layouts</button>
+      <button onclick="navegar('dicas')">Dicas para Novatos</button>
+      <button onclick="navegar('resumo')">Resumo da Rotina</button>
+    </section>
+
+    <section id="conteudo"></section>
+  </main>
+
+  <footer>
+    Desenvolvido por Claudio Junior, Operador de Loja III
+  </footer>
+
+  <script src="script.js"></script>
+
+<!-- Checklists por corredor -->
+<section id="checklists" class="hidden">
+  <h2>Checklists por Corredor</h2>
+  <div class="checklist" data-corredor="farinacio">
+    <h3>Corredor do Farinácio</h3>
+    <ul>
+      <li><input type="checkbox"> Verificar validade</li>
+      <li><input type="checkbox"> Verificar aéreos</li>
+      <li><input type="checkbox"> Abastecer todos os produtos</li>
+      <li><input type="checkbox"> Frenteamento completo</li>
+    </ul>
+  </div>
+  <!-- Adicionar os outros corredores aqui -->
+</section>
+
+<!-- Dicas para Novatos -->
+<section id="dicas" class="hidden">
+  <h2>Dicas para Novos Colaboradores</h2>
+  <div>
+    <h3>Comportamento</h3>
+    <ul>
+      <li>Seja educado e prestativo com os clientes.</li>
+      <li>Evite conversas paralelas durante o expediente.</li>
+    </ul>
+    <h3>Organização</h3>
+    <ul>
+      <li>Mantenha o espaço de trabalho limpo.</li>
+      <li>Evite deixar caixas espalhadas.</li>
+    </ul>
+    <!-- Continuação das dicas... -->
+  </div>
+</section>
+
+<!-- Resumo da Rotina -->
+<section id="resumo" class="hidden">
+  <h2>Resumo da Rotina</h2>
+  <form>
+    <label for="foto">Tirar Foto:</label>
+    <input type="file" accept="image/*" capture="environment"><br><br>
+    <label for="horario">Horário:</label>
+    <input type="time" id="horario"><br><br>
+    <label for="obs">Observações:</label><br>
+    <textarea id="obs" rows="4" cols="30"></textarea><br>
+    <button type="submit">Salvar Resumo</button>
+  </form>
+</section>
+
+</body>
+</html>
